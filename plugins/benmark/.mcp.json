@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "benmark": {
+      "type": "http",
+      "url": "https://connector.benmark.ai/mcp"
+    }
+  }
+}
