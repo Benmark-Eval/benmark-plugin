@@ -1,0 +1,10 @@
+{
+  "name": "benmark",
+  "version": "0.1.0",
+  "description": "Tested instructions for Meta ads work, for benmark members. Adds the benmark connector and a skill that makes Claude read benmark's instructions before it builds or uploads campaigns or explains why an ad worked.",
+  "author": {
+    "name": "benmark"
+  },
+  "homepage": "https://benmark.ai",
+  "keywords": ["meta ads", "paid social", "campaign upload", "ad analysis"]
+}
