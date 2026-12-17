@@ -9,7 +9,7 @@
       "name": "benmark",
       "source": "./plugins/benmark",
       "description": "Tested instructions for Meta ads work, for benmark members. Adds the benmark connector and the skill that makes Claude read benmark's instructions first.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }
